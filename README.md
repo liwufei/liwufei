@@ -26,7 +26,7 @@
 
 ## 🌐 Languages and Tools
 
-[![My Skills](https://skillicons.dev/icons?i=ai,ansible,astro,bootstrap,css,docker,elasticsearch,express,fastapi,flask,git,github,githubactions,gitlab,go,grafana,graphql,html,js,jenkins,jquery,kubernetes,laravel,linux,md,mongodb,mysql,nestjs,netlify,nginx,nodejs,nuxtjs,php,postgres,prisma,prometheus,py,rabbitmq,redis,rust,sqlite,symfony,tauri,terraform,ts,vite,vscode,vue,wasm,wordpress)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=bootstrap,css,docker,fastapi,git,github,go,html,js,laravel,md,mysql,nginx,nodejs,nuxtjs,php,py,redis,ts,vue,wordpress)](https://skillicons.dev)
 
 ## ✨ Stats and Contributions
 
