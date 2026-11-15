@@ -31,8 +31,8 @@
 ## ✨ Stats and Contributions
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=liwufei&theme=tokyonight" width="48%">
+  <img src="https://github-stats-extended.vercel.app/api?username=liwufei&theme=tokyonight" width="48%">
   <img src="https://streak-stats.demolab.com/?user=liwufei&theme=tokyonight" width="48%">
 </p>
 
-[![My Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=liwufei&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<!-- [![My Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=liwufei&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
