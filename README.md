@@ -1,10 +1,10 @@
-<h1 align="center"> 🙏🏻 Hi, I'm Li Wufei <img src="./images/hi.gif" width="30px"> ! </h1>
+<h1 align="center"> 🙏🏻 Hi, I'm Li Wufei <img src="./images/hi.gif" width="30px" alt="hi"> ! </h1>
 
-<img src="./images/header.png">
+<img src="./images/header.png" alt="header">
 
 ## 💡 About me
 
-<img src="./images/about.png" width="50%" align="right">
+<img src="./images/about.png" width="50%" align="right" alt="about me">
 
 <h3> 🧑 I'm a Programmer, Developer, and Freelancer ! </h3>
 
@@ -31,8 +31,8 @@
 ## ✨ Stats and Contributions
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=liwufei&theme=tokyonight" width="48%">
-  <img src="https://streak-stats.demolab.com/?user=liwufei&theme=tokyonight" width="48%">
+  <img src="https://github-stats-extended.vercel.app/api?username=liwufei&theme=tokyonight" width="48%" alt="GitHub Stats">
+  <img src="https://streak-stats.demolab.com/?user=liwufei&theme=tokyonight" width="48%" alt="GitHub Streak">
 </p>
 
 <!-- [![My Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=liwufei&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
