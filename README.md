@@ -12,13 +12,13 @@
 
 - 🌱 I'm currently learning **Everything 🤣**
 
-- 💬 Ask me about **PHP, Go, MySQL, Redis, Docker, Kubernetes**
+- 💬 Ask me about **PHP, Python, Go, Rust**
 
 - 📫 How to reach me **<liwufei@email.cn>**
 
 - 👨‍💻 All of my projects are available at [https://github.com/liwufei](https://github.com/liwufei)
 
-- 📝 I regularly write articles on [https://liwufei.com](https://liwufei.com)
+- 📝 I regularly write articles on [https://liwufei.cn](https://liwufei.cn)
 
 - 📄 Know about my experiences [https://liwufei.me](https://liwufei.me)
 
